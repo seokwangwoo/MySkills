@@ -6,6 +6,7 @@ GitHub Copilot에서 재사용하기 위한 한국어 에이전트 및 스킬 �
 
 | 에이전트 | 용도 |
 |---|---|
+| [ChatGPT-style Partner](.github/agents/chatgpt-style-partner.agent.md) | ChatGPT와 유사한 범용 대화·사고·설계·실행 경험을 목표로 하는 확장 프로필 |
 | General Partner | 일상적인 기술 대화, 학습, 아이디어, 설계 및 구현을 함께 진행하는 기본 파트너 |
 | Software Architect | 시스템 구조, 요구사항, 상태 전이, 인터페이스 설계 |
 | Product Designer | 사용자 목적, 실제 사용 흐름, 업무 도구 및 제품 기획 |
@@ -20,7 +21,9 @@ GitHub Copilot에서 재사용하기 위한 한국어 에이전트 및 스킬 �
 2. Copilot 앱 또는 IDE에서 사용자 지정 에이전트를 선택한다. CLI를 사용할 경우 해당 환경의 에이전트 선택 기능을 사용한다.
 3. 모델과 추론 강도는 환경에서 선택한다. 프로필에서는 특정 모델을 고정하지 않는다.
 
-일반 작업은 General Partner로 시작한다. 복잡한 시스템은 Software Architect, 사용자 중심 제품은 Product Designer, 중요한 설계 검증은 Design Reviewer를 사용한다. 단순한 작업에는 여러 에이전트를 강제로 사용하지 않는다.
+ChatGPT와 유사한 범용 경험을 원하면 ChatGPT-style Partner로 시작한다. 가벼운 범용 프로필은 General Partner를 사용한다. 복잡한 시스템은 Software Architect, 사용자 중심 제품은 Product Designer, 중요한 설계 검증은 Design Reviewer를 사용한다. 단순한 작업에는 여러 에이전트를 강제로 사용하지 않는다.
+
+[ChatGPT-style Partner 사용 및 비교 평가](docs/chatgpt-style-partner.md)
 
 ## 운영 원칙
 
